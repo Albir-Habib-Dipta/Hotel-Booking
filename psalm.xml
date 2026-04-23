@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<psalm
+    errorLevel="5"
+    resolveFromConfigFile="true"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="https://getpsalm.org/schema/psalm"
+    xsi:schemaLocation="https://getpsalm.org/schema/psalm vendor/vimeo/psalm/config.xsd"
+>
+    <projectFiles>
+        <directory name="app" />
+        <directory name="bootstrap" />
+        <directory name="config" />
+        <directory name="database" />
+        <directory name="routes" />
+        <directory name="tests" />
+        <ignoreFiles>
+            <directory name="vendor" />
+        </ignoreFiles>
+    </projectFiles>
+
+    <issueHandlers>
+        <UndefinedClass>
+            <errorLevel type="suppress">
+                <directory name="app" />
+                <directory name="routes" />
+            </errorLevel>
+        </UndefinedClass>
+        <MixedReturnStatement>
+            <errorLevel type="suppress" />
+        </MixedReturnStatement>
+        <MixedInferredReturnType>
+            <errorLevel type="suppress" />
+        </MixedInferredReturnType>
+        <UndefinedMethod>
+            <errorLevel type="suppress">
+                <directory name="app" />
+                <directory name="routes" />
+            </errorLevel>
+        </UndefinedMethod>
+    </issueHandlers>
+</psalm>
